@@ -36,8 +36,8 @@ https://developer.mozilla.org/ja/docs/Web/CSS
 
 ### normal
 
-https://developer.mozilla.org/ja/docs/Web/JavaScript
-https://jsprimer.net/
+https://developer.mozilla.org/ja/docs/Web/JavaScript  
+https://jsprimer.net/  
 D3
 graphDB
 
@@ -47,20 +47,20 @@ graphDB
 
 ### normal
 
-http://railstutorial.jp/
-https://railsguides.jp/
+http://railstutorial.jp/  
+https://railsguides.jp/  
 
 ### tiny
 
-https://www.amazon.co.jp/dp/4774175676/
-（https://www.ruby.or.jp/ja/certification/examination/）
+https://www.amazon.co.jp/dp/4774175676/  
+（https://www.ruby.or.jp/ja/certification/examination/）  
 
 ## Git
 
 ### normal
 
-https://backlog.com/ja/git-tutorial/
-https://git-scm.com/book/ja/v2
+https://backlog.com/ja/git-tutorial/  
+https://git-scm.com/book/ja/v2  
 
 ### tiny
 
