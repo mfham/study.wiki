@@ -89,3 +89,15 @@ https://git-scm.com/book/ja/v2
 https://aws.amazon.com/jp/aws-jp-introduction/aws-jp-webinar-service-cut/
 
 ### tiny
+
+## English
+
+### normal
+
+Forest(book)
+
+### tiny
+
+https://hapaeikaiwa.com/category/english-column/
+http://english-columns.weblio.jp/
+https://eikaiwa.dmm.com/blog/
